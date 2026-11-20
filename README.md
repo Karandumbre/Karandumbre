@@ -4,7 +4,15 @@ Full-stack engineer from Pune, ~9 years. These days mostly building AI agents an
 
 I like owning things end to end: the agent, the API, the database, the UI on top, and keeping it running after launch. Most of my work has been in fintech, banking and e-commerce, where things breaking in prod actually costs money.
 
-### Things I've built
+### Projects
+
+**Kai – AI health coach** (freelance, for Primacy)
+Voice AI coach on Gemini and LangGraph. Real-time voice through the Gemini Live API, 57 tools, long-term memory with embeddings. Safety sits in the backend, not the prompt: one tool registry validates every call, asks for confirmation before risky actions and logs everything. Built the whole platform: Next.js frontend, FastAPI backend (105 endpoints, 37 Postgres tables), wearable data pipeline with Terra, serverless AWS in Terraform. Ran a beta with a few hundred users before the client discontinued the product.
+
+**Wishkr – WhatsApp gifting assistant** (founder)
+Started and ran my own gifting product. A WhatsApp assistant for occasion reminders and gift ideas, built on Google ADK and Gemini, with gift matching using embeddings. FastAPI + Postgres backend, React Native and Next.js apps, Razorpay payments, vendor workflows. Launched with real users and orders, sourced vendors myself. Shut it down later as I couldn't raise funding to keep it going.
+
+### Things I've built at work
 
 - **AI agents for procurement** – LLM sub-agents for supplier discovery, validation and procurement, calling real enterprise APIs
 - **A debt facility system for a B2B fintech** – tracks lender funding against invoices, 10,000+ transactions a day at 99.9% uptime
@@ -24,7 +32,7 @@ I like owning things end to end: the agent, the API, the database, the UI on top
 
 ### Stack at a glance
 
-    AI           LLM agents, tool calling, RAG, embeddings, LangGraph, Google ADK, Gemini, evals
+    AI           LLM agents, tool calling, RAG, embeddings, LangGraph, Google ADK, Gemini, Gemini Live, evals
     Languages    Python, TypeScript, JavaScript
     Backend      FastAPI, Node.js, REST, GraphQL, WebSockets, SSE
     Data         PostgreSQL, DynamoDB, Redis, RabbitMQ
