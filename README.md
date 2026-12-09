@@ -8,7 +8,7 @@ I like owning things end to end: the agent, the API, the database, the UI on top
 
 ### Projects
 
-**Kai – AI health coach** (freelance, for Primacy)
+**Kai – AI health coach**
 Voice AI coach on Gemini and LangGraph. Real-time voice through the Gemini Live API, 57 tools, long-term memory with embeddings. Safety sits in the backend, not the prompt: one tool registry validates every call, asks for confirmation before risky actions and logs everything. Built the whole platform: Next.js frontend, FastAPI backend (105 endpoints, 37 Postgres tables), wearable data pipeline with Terra, serverless AWS in Terraform with 87 production deploys. Beta used by a few hundred users; the client has since closed the product.
 
 **Wishkr – WhatsApp gifting assistant** (founder)
