@@ -16,14 +16,14 @@ Started and ran my own gifting product. A WhatsApp assistant for occasion remind
 
 ### Things I've built at work
 
-- **AI agents for procurement** (Publicis Sapient) – LLM sub-agents for supplier discovery, validation and procurement, calling real enterprise APIs
-- **Purchase order monitoring APIs** (Publicis Sapient) – 34% fewer false alerts, 5x faster responses
-- **Checkout for a global beer brand** (Publicis Sapient) – led 5 developers, live in 4 regions, WCAG AA, 30% faster load
-- **A debt facility system** (Sprinque) – tracks lender funding against invoices, 10,000+ transactions a day at 99.9% uptime
-- **A credit risk engine** (Sprinque) – pulls data from Creditsafe, Schufa, Yapily and others to decide credit limits for business buyers
-- **Settlement automation** (Sprinque) – 50,000+ invoices settled without manual work
-- **A merchant dashboard MVP in ~2 months** (Sprinque) – used by 50+ sellers across 4+ marketplaces
-- **Real-time live score updates** (Bajaj Finserv) – Socket.IO, about 10,000 app users
+- **AI agents for procurement** – LLM sub-agents for supplier discovery, validation and procurement, calling real enterprise APIs
+- **Purchase order monitoring APIs** – 34% fewer false alerts, 5x faster responses
+- **Checkout for a global beer brand** – led 5 developers, live in 4 regions, WCAG AA, 30% faster load
+- **A debt facility system** – tracks lender funding against invoices, 10,000+ transactions a day at 99.9% uptime
+- **A credit risk engine** – pulls data from Creditsafe, Schufa, Yapily and others to decide credit limits for business buyers
+- **Settlement automation** – 50,000+ invoices settled without manual work
+- **A merchant dashboard MVP in ~2 months** – used by 50+ sellers across 4+ marketplaces
+- **Real-time live score updates** – Socket.IO, about 10,000 app users
 
 ### What I work on
 
