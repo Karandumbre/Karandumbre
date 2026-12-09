@@ -2,7 +2,7 @@
 
 **Senior Full-Stack AI Engineer** · Python · FastAPI · LLM Agents · Next.js · 9+ years
 
-Lead Experience Engineer at **Publicis Sapient**, building LLM agents for enterprise procurement. Before that, 3 years remote with **Sprinque**, an Amsterdam B2B fintech.
+Lead Engineer, building LLM agents for enterprise procurement. Before that, 3 years remote with **Sprinque**, an Amsterdam B2B fintech.
 
 I like owning things end to end: the agent, the API, the database, the UI on top, and keeping it running after launch. Most of my work has been in fintech, banking and e-commerce, where things breaking in prod actually costs money.
 
