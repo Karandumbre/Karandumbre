@@ -56,4 +56,4 @@ Open to **Senior AI Engineer / Senior Full-Stack** roles: remote, or relocation 
 
 ### Reach me
 
-[karandumbre1@gmail.com](mailto:karandumbre1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karandumbre) · [Portfolio](https://portfolio.karandumbre1.workers.dev) · [Download CV](https://portfolio.karandumbre1.workers.dev/Karan_Dumbre_CV.pdf) · [Twitter / X](https://x.com/karandumbre)
+[karan.dumbre968@gmail.com](mailto:karan.dumbre968@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karandumbre) · [Portfolio](https://portfolio.karandumbre1.workers.dev) · [Download CV](https://portfolio.karandumbre1.workers.dev/Karan_Dumbre_CV.pdf) · [Twitter / X](https://x.com/karandumbre)
